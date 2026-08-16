@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>글 목록 · rz-gangseo-coin</title>
+  <meta name="description" content="rz-gangseo-coin에 올라온 글 목록입니다.">
+  <link rel="canonical" href="https://magok-coin-karaoke-note.hwagok-karaoke-insider.xyz/posts.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+ :root {
+ --primary: #07070e;
+ --secondary: #f2f2ff;
+ --accent: #7c3aed;
+ --grid-color: rgba(124, 58, 237, 0.08);
+ --text-muted: #8a8a9a;
+ --gap: 32px;
+ --padding: 48px;
+ --section-gap: 80px;
+ }
+
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+
+ body {
+ font-family: 'Noto Sans KR', sans-serif;
+ background-color: var(--primary);
+ color: var(--secondary);
+ line-height: 1.6;
+ font-size: 16px;
+ -webkit-font-smoothing: antialiased;
+ }
+
+ .n-hero-vw1o-grid {
+ background-image:
+ linear-gradient(var(--grid-color) 1px, transparent 1px),
+ linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
+ background-size: 40px 40px;
+ background-color: var(--primary);
+ }
+
+ h1, h2, h3, h4, h5, h6 {
+ font-family: 'Barlow Condensed', sans-serif;
+ font-weight: 700;
+ text-transform: uppercase;
+ letter-spacing: 0.05em;
+ line-height: 1.2;
+ }
+
+ .k-foot-2ewe {
+ min-height: 70vh;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: flex-start;
+ padding: var(--padding);
+ position: relative;
+ overflow: hidden;
+ }
+
+ .k-foot-2ewe::after {
+ content: '';
+ position: absolute;
+ top: 50%;
+ right: -100px;
+ width: 300px;
+ height: 300px;
+ border: 2px solid var(--accent);
+ border-radius: 50%;
+ opacity: 0.15;
+ transform: translateY(-50%);
+ }
+
+ .r-nav-r4kq-badge {
+ display: inline-flex;
+ align-items: center;
+ gap: 8px;
+ margin-bottom: 16px;
+ }
+
+ .r-nav-r4kq-badge-icon {
+ width: 12px;
+ height: 12px;
+ background: var(--accent);
+ }
+
+ .r-nav-r4kq-badge-text {
+ font-family: 'Barlow Condensed', sans-serif;
+ text-transform: uppercase;
+ font-size: 0.8rem;
+ letter-spacing: 0.1em;
+ color: var(--text-muted);
+ }
+
+ .k-foot-2ewe-title {
+ font-size: clamp(3rem, 8vw, 6rem);
+ margin-bottom: var(--gap);
+ max-width: 900px;
+ line-height: 0.95;
+ }
+
+ .k-foot-2ewe-subtitle {
+ font-size: 1.25rem;
+ color: var(--text-muted);
+ max-width: 600px;
+ margin-bottom: 32px;
+ }
+
+ .m-nav-f58f {
+ padding: var(--section-gap) var(--padding);
+ position: relative;
+ }
+
+ .m-nav-f58f-title {
+ font-size: clamp(2rem, 4vw, 3rem);
+ margin-bottom: var(--gap);
+ border-left: 4px solid var(--accent);
+ padding-left: var(--gap);
+ }
+
+ .x-btn-s0ae-grid {
+ display: grid;
+ grid-template-columns: repeat(4, 1fr);
+ gap: 2px;
+ margin-top: var(--gap);
+ }
+
+ .x-btn-s0ae-cell {
+ background: rgba(255, 255, 255, 0.03);
+ padding: var(--gap) 24px;
+ border-left: 1px solid rgba(124, 58, 237, 0.2);
+ }
+
+ .x-btn-s0ae-cell-label {
+ font-family: 'Barlow Condensed', sans-serif;
+ text-transform: uppercase;
+ font-size: 0.75rem;
+ color: var(--text-muted);
+ margin-bottom: 8px;
+ letter-spacing: 0.1em;
+ }
+
+ .x-btn-s0ae-cell-value {
+ font-family: 'Barlow Condensed', sans-serif;
+ font-size: 2.5rem;
+ font-weight: 700;
+ color: var(--accent);
+ }
+
+ .x-main-fbwy-layout {
+ display: grid;
+ grid-template-columns: 1.4fr 1fr;
+ gap: var(--gap);
+ margin-top: var(--gap);
+ }
+
+ .x-hero-7mh3-block {
+ padding: var(--padding);
+ background: rgba(255, 255, 255, 0.02);
+ border: 1px solid rgba(124, 58, 237, 0.1);
+ position: relative;
+ }
+
+ .x-hero-7mh3-block::before {
+ content: '';
+ position: absolute;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 2px;
+ background: var(--accent);
+ }
+
+ .x-img-e4zj {
+ list-style: none;
+ }
+
+ .x-img-e4zj-item {
+ padding: 16px 0;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+ display: flex;
+ align-items: flex-start;
+ gap: 16px;
+ }
+
+ .x-img-e4zj-item-number {
+ font-family: 'Barlow Condensed', sans-serif;
+ font-weight: 700;
+ color: var(--accent);
+ min-width: 24px;
+ }
+
+ .r-body-20hn-timeline {
+ position: relative;
+ margin: var(--gap) 0;
+ padding-left: 40px;
+ }
+
+ .r-body-20hn-line {
+ position: absolute;
+ top: 0;
+ left: 15px;
+ width: 2px;
+ height: 100%;
+ background: rgba(124, 58, 237, 0.3);
+ }
+
+ .r-body-20hn-stop {
+ position: relative;
+ margin-bottom: var(--gap);
+ }
+
+ .r-body-20hn-stop::before {
+ content: '';
+ position: absolute;
+ left: -33px;
+ top: 8px;
+ width: 12px;
+ height: 12px;
+ background: var(--primary);
+ border: 2px solid var(--accent);
+ border-radius: 50%;
+ }
+
+ .m-box-ywdo-table {
+ width: 100%;
+ border-collapse: collapse;
+ margin-top: var(--gap);
+ }
+
+ .m-box-ywdo-table th {
+ font-family: 'Barlow Condensed', sans-serif;
+ text-transform: uppercase;
+ text-align: left;
+ padding: 16px;
+ border-bottom: 2px solid var(--accent);
+ font-weight: 700;
+ letter-spacing: 0.05em;
+ }
+
+ .m-box-ywdo-table td {
+ padding: 16px;
+ border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+ }
+
+ .v-card-gf0f {
+ padding: var(--padding);
+ border-top: 1px solid rgba(124, 58, 237, 0.2);
+ margin-top: var(--section-gap);
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+
+ .v-card-gf0f-copyright {
+ font-size: 0.9rem;
+ color: var(--text-muted);
+ }
+
+ .t-btn-vobt {
+ display: none;
+ cursor: pointer;
+ padding: 8px;
+ }
+
+ .t-btn-vobt-line {
+ width: 24px;
+ height: 2px;
+ background: var(--secondary);
+ margin: 6px 0;
+ transition: 0.3s;
+ }
+
+ .q-head-r50v {
+ display: flex;
+ gap: var(--gap);
+ padding: var(--padding);
+ border-bottom: 1px solid rgba(124, 58, 237, 0.1);
+ position: sticky;
+ top: 0;
+ background: rgba(7, 7, 14, 0.9);
+ backdrop-filter: blur(10px);
+ z-index: 100;
+ }
+
+ .q-head-r50v-brand {
+ font-family: 'Barlow Condensed', sans-serif;
+ font-size: 1.2rem;
+ font-weight: 700;
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+ color: var(--accent);
+ margin-right: auto;
+ }
+
+ .q-head-r50v-link {
+ color: var(--text-muted);
+ text-decoration: none;
+ font-size: 0.9rem;
+ text-transform: uppercase;
+ letter-spacing: 0.05em;
+ transition: color 0.3s;
+ }
+
+ .q-head-r50v-link:hover {
+ color: var(--secondary);
+ }
+
+ .n-box-aexl {
+ font-size: 0.9rem;
+ color: var(--text-muted);
+ padding: var(--gap);
+ border-left: 3px solid var(--accent);
+ margin-top: var(--gap);
+ background: rgba(124, 58, 237, 0.05);
+ }
+
+ @media (max-width: 768px) {
+ .t-btn-vobt {
+ display: block;
+ }
+
+ .q-head-r50v {
+ flex-direction: column;
+ gap: 16px;
+ }
+
+ .q-head-r50v-menu {
+ display: none;
+ width: 100%;
+ }
+
+ .q-head-r50v-menu.active {
+ display: flex;
+ flex-direction: column;
+ gap: 16px;
+ }
+
+ .x-btn-s0ae-grid {
+ grid-template-columns: repeat(2, 1fr);
+ }
+
+ .x-main-fbwy-layout {
+ grid-template-columns: 1fr;
+ }
+
+ .k-foot-2ewe {
+ min-height: 50vh;
+ }
+
+ .v-card-gf0f {
+ flex-direction: column;
+ gap: 16px;
+ text-align: center;
+ }
+ }
+
+ .t-img-9gt4-frame {
+ border: 1px solid rgba(124, 58, 237, 0.3);
+ position: relative;
+ }
+
+ .t-img-9gt4-frame::before {
+ content: '';
+ position: absolute;
+ top: 4px;
+ left: 4px;
+ right: 4px;
+ bottom: 4px;
+ border: 1px solid rgba(124, 58, 237, 0.1);
+ pointer-events: none;
+ }
+
+ .n-box-yjox-decoration {
+ position: absolute;
+ width: 60px;
+ height: 60px;
+ border: 1px solid rgba(124, 58, 237, 0.15);
+ transform: rotate(45deg);
+ }
+ </style>
+  <meta property="og:title" content="글 목록 · rz-gangseo-coin">
+  <meta property="og:description" content="rz-gangseo-coin에 올라온 글 목록입니다.">
+  <meta property="og:url" content="https://magok-coin-karaoke-note.hwagok-karaoke-insider.xyz/posts.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="container">
+    <header class="q-head-r50v">
+ <div class="q-head-r50v-brand">마곡 코인노래방 요금</div>
+ <div class="t-btn-vobt" id="hamburger">
+ <div class="t-btn-vobt-line"></div>
+ <div class="t-btn-vobt-line"></div>
+ <div class="t-btn-vobt-line"></div>
+ </div>
+ <nav class="q-head-r50v-menu" id="navMenu">
+ <a href="#가격정보" class="q-head-r50v-link">요금 안내</a>
+ <a href="#이용기준" class="q-head-r50v-link">이용 기준</a>
+ <a href="#유의사항" class="q-head-r50v-link">유의사항</a>
+ <a href="#적합성" class="q-head-r50v-link">나에게 맞는가</a>
+ </nav>
+ </header>
+    <main>
+      <h1>글 목록</h1>
+      <p>전체 2개</p>
+      <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260731-0035.html">마곡 코인노래방 요금 구조 및 이용 가이드</a>
+        <p class="post-item__summary">서울특별시 강서구 마곡 일대는 다양한 문화 및 편의 시설이 들어서면서 시민들의 주요 여가 장소로 자리 잡았습니다. 이 중 코인노래방은 원하는 시간이나 곡 수에 맞춰 개별 결제가 가능하여 부담 없이 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260731-0044.html">마곡 코인노래방 요금 체계 및 이용 안내</a>
+        <p class="post-item__summary">마곡지구 일대의 코인노래방은 주거 공간과 상업지구가 결합된 특성상 다양한 이용객이 찾는 문화 공간입니다. 최근 카드 결제와 간편 결제 시스템이 보편화되면서 이용 편의성이 향상되었습니다. 요금 체계는</p>
+      </li>
+      </ul>
+
+    </main>
+  </div>
+</body>
+</html>
